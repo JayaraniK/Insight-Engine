@@ -1,0 +1,103 @@
+id,source,date,city,rating,text
+1,support_ticket,2026-08-07,Chennai,1,Pause option is hidden under Account > Billing > Manage. Why??
+2,nps,2026-10-28,Bengaluru,4,Bought the filter from you but no instructions came with it.
+3,instagram,2026-09-01,Hyderabad,4,Best filter coffee I've had outside home. Strong and aromatic.
+4,instagram,2026-06-20,Bengaluru,1,Order stuck at Hosur hub for 3 days. Coffee smelled stale on opening.
+5,support_ticket,2026-11-08,Bengaluru,3,"Love the coffee, hate the plastic waste."
+6,app_review,2026-09-07,Chennai,2,Pause worked but it restarted without telling me.
+7,instagram,2026-07-18,Hyderabad,2,Third delay this month. I understand it's monsoon but at least tell us before.
+8,app_review,2026-11-22,Hyderabad,3,"First time using a filter, no idea how much powder to add."
+9,nps,2026-08-03,Hyderabad,3,Delivery delays are killing the freshness promise.
+10,app_review,2026-08-15,Chennai,4,Ratio of coffee to water? Mine overflowed.
+11,instagram,2026-06-01,Bengaluru,3,429 for 250g is too much. Will buy from a local shop instead.
+12,support_ticket,2026-07-17,Hyderabad,1,Outer box was soaked and inner pouch had moisture. Had to throw half.
+13,support_ticket,2026-07-10,Bengaluru,2,"App only shows cancel, not pause. Lost a customer, me."
+14,app_review,2026-11-01,Bengaluru,3,"Dripping takes forever. Customer care told me to change grind, how would I know?"
+15,app_review,2026-06-29,Chennai,3,No notice before price increase. Found out from my bank SMS.
+16,support_ticket,2026-06-15,Bengaluru,2,Mixed up the grind. Exchange possible?
+17,app_review,2026-06-22,Hyderabad,3,"Couldn't pause, so I cancelled. Will come back maybe."
+18,app_review,2026-10-15,Chennai,2,Your grind names don't match what my filter needs. Help!
+19,instagram,2026-10-19,Bengaluru,3,The pouch isn't accepted in BBMP dry waste. Change it please.
+20,instagram,2026-07-25,Bengaluru,3,Spent 10 minutes searching for pause. Finally emailed support.
+21,nps,2026-09-11,Bengaluru,4,"I use a South Indian filter, didn't know which option, picked espresso by mistake."
+22,instagram,2026-10-11,Chennai,4,Can you offer plastic-free or compostable packaging?
+23,support_ticket,2026-06-29,Bengaluru,1,Rain-la delivery late aagudhu every time. Please fix.
+24,app_review,2026-11-07,Chennai,3,"Order arrived late, chicory smell was strong but coffee smell weak, I think it sat somewhere humid."
+25,support_ticket,2026-06-02,Bengaluru,2,Loved it but the new price is hard to justify.
+26,support_ticket,2026-06-18,Bengaluru,4,"Strong kaapi, perfect for mornings."
+27,app_review,2026-10-10,Chennai,4,The brass davara set is beautiful.
+28,instagram,2026-07-25,Bengaluru,3,Got charged while I was travelling. I thought I paused it. email anand_t@example.com
+29,instagram,2026-08-02,Bengaluru,3,A smaller 100g pack at a lower price would help students.
+30,support_ticket,2026-06-25,Chennai,2,"Ordered fine grind, it clogged my filter completely. Took 40 minutes to drip."
+31,nps,2026-09-17,Chennai,4,Should I use hot or boiling water for the top chamber?
+32,app_review,2026-11-20,Chennai,3,Why do I have to call to pause a subscription in 2026?
+33,app_review,2026-09-12,Bengaluru,3,Price hike plus late delivery. Thinking of cancelling.
+34,app_review,2026-08-03,Chennai,1,Customer support paused it for me but app still shows active.
+35,instagram,2026-07-06,Bengaluru,3,Good coffee but not worth the new price.
+36,nps,2026-09-27,Bengaluru,3,Please put brewing instructions in the box.
+37,instagram,2026-10-19,Bengaluru,1,Holiday mode please! Pausing is so painful.
+38,app_review,2026-06-24,Bengaluru,3,How much milk to decoction ratio? New to filter coffee.
+39,instagram,2026-10-03,Bengaluru,2,"Tried to pause because deliveries keep coming late in the rain, but couldn't find pause."
+40,instagram,2026-06-16,Bengaluru,2,"Annual plan discount please, the monthly price is high now."
+41,app_review,2026-09-08,Chennai,5,"Gifted to my parents, they loved it. WhatsApp 98860 77889."
+42,nps,2026-10-28,Chennai,3,"Expected Tuesday, got it Saturday. Ran out of coffee for 4 days, had to buy instant :("
+43,instagram,2026-07-10,Hyderabad,2,Confused between 'Filter Classic' and 'Filter Fine'.
+44,support_ticket,2026-06-18,Bengaluru,3,No delivery update for 5 days. Customer care said rain delay. Should have informed.
+45,app_review,2026-08-20,Hyderabad,1,How do I pause my subscription? Can't find it anywhere in the app.
+46,instagram,2026-10-07,Bengaluru,3,"Going to US for a month, wanted to pause, ended up cancelling because I couldn't find pause."
+47,app_review,2026-07-17,Bengaluru,1,Can you ship earlier during monsoon so it reaches on time?
+48,app_review,2026-10-31,Bengaluru,3,Would happily pay a deposit for a returnable steel dabba.
+49,instagram,2026-06-22,Bengaluru,3,Late again. By the time it comes the decoction tastes flat.
+50,app_review,2026-11-06,Bengaluru,2,Please bring back the old pricing for loyal subscribers.
+51,nps,2026-11-29,Chennai,2,"Subscription is supposed to be fresh coffee. Arrived a week late, not fresh anymore. Contact: meena.s@example.com"
+52,nps,2026-08-01,Bengaluru,3,Can I use this in a French press? The app doesn't say which grind.
+53,support_ticket,2026-11-19,Chennai,5,Customer care was very polite and quick.
+54,nps,2026-06-19,Chennai,1,Want to skip one delivery as I have extra stock. Not possible from app?
+55,app_review,2026-10-05,Chennai,3,"Delivery guy said roads flooded near Silk Board, pack reached after 5 days, aroma gone."
+56,nps,2026-07-04,Bengaluru,2,Need a simple pause button on home screen.
+57,support_ticket,2026-07-08,Bengaluru,2,It took 7 days to reach Kondapur. Hyderabad rains are not that bad!
+58,instagram,2026-10-18,Bengaluru,4,A grind size quiz or picture would really help first timers.
+59,app_review,2026-11-18,Bengaluru,3,Price increase without any improvement in service.
+60,support_ticket,2026-08-07,Bengaluru,3,Is the pouch recyclable? Nothing written on it.
+61,support_ticket,2026-07-02,Bengaluru,2,The courier partner you use is unreliable when it rains.
+62,support_ticket,2026-07-30,Hyderabad,2,"Monsoon delays I can accept, but no SMS or update is not acceptable."
+63,nps,2026-07-17,Bengaluru,2,"Got my pack after a long delay, it was lumpy. Is it safe to use?"
+64,app_review,2026-06-24,Bengaluru,5,"The 80:20 blend is perfect. My number is 99001 23456, call after 6pm."
+65,app_review,2026-06-01,Bengaluru,5,Can you add a decaf option?
+66,nps,2026-07-12,Bengaluru,3,Paying more now and still getting all this plastic.
+67,instagram,2026-10-22,Hyderabad,4,Smells amazing every morning. Thank you!
+68,app_review,2026-08-14,Bengaluru,3,"Late, damp and stale. Not what I pay for."
+69,app_review,2026-09-03,Bengaluru,3,How long should I let the decoction drip?
+70,support_ticket,2026-06-11,Chennai,2,Please make skip next delivery easier.
+71,app_review,2026-08-31,Chennai,4,App is easy to use for ordering.
+72,app_review,2026-07-07,Bengaluru,3,Very slow delivery in July and August.
+73,support_ticket,2026-11-29,Chennai,1,"Coffee came 4 days late because of rain, the powder had gone soft and lost its smell. Mail ravi.kumar88@example.com for the refund."
+74,support_ticket,2026-09-14,Bengaluru,4,Will you sell filter coffee in a bigger 1kg pack?
+75,nps,2026-09-14,Bengaluru,2,Is there a cheaper plan for one person?
+76,support_ticket,2026-06-28,Bengaluru,5,"Nice coffee, 5 stars."
+77,instagram,2026-07-27,Bengaluru,2,Price went up from 349 to 429 for the same 250g. That's a big jump.
+78,nps,2026-08-18,Chennai,4,Good.
+79,app_review,2026-11-16,Bengaluru,2,Which grind should I choose for a brass filter? The options are confusing.
+80,nps,2026-08-11,Chennai,3,Use paper based packing like other brands.
+81,nps,2026-11-12,Bengaluru,5,ok
+82,nps,2026-06-08,Hyderabad,3,A short video on making decoction would be great.
+83,support_ticket,2026-10-27,Bengaluru,4,Please stop using so much plastic. Three layers for one pouch! Reach me at +91 90080 55512.
+84,app_review,2026-10-31,Bengaluru,3,"Please add a guide on grind size for steel vs brass filters. My email is priya.r@example.com, please reply."
+85,nps,2026-09-20,Chennai,4,What is the difference between medium and filter grind on your app?
+86,app_review,2026-09-07,Hyderabad,4,Tastes like Kumbakonam degree coffee!
+87,app_review,2026-09-20,Bengaluru,2,"Decoction too strong and bitter, maybe the grind is too fine? Also how much powder should I use?"
+88,support_ticket,2026-07-08,Hyderabad,2,Where is my order?? Its been 6 days. Tracking just says in transit.
+89,nps,2026-11-07,Bengaluru,3,Too expensive now compared to local roasters.
+90,nps,2026-10-08,Bengaluru,4,"My coffee tastes weak, I think I'm doing the decoction wrong."
+91,nps,2026-10-26,Chennai,3,Love the blend but the late deliveries during rains make me want to cancel.
+92,support_ticket,2026-07-20,Bengaluru,4,Too much packaging for a small pack. Call me on 98450 12345.
+93,support_ticket,2026-11-05,Chennai,5,"Delivered on time, as always. Happy subscriber."
+94,app_review,2026-10-20,Chennai,2,"Cyclone week in Chennai, understood, but then the next order was also late."
+95,instagram,2026-08-04,Bengaluru,3,My last two deliveries were late and the coffee tasted old.
+96,nps,2026-09-28,Hyderabad,3,"Coffee passes through too fast, decoction is watery. Wrong grind?"
+97,support_ticket,2026-10-09,Chennai,3,"Grind too coarse for my filter, decoction very light."
+98,app_review,2026-08-12,Bengaluru,4,"Bought the 'fine' option, now the filter holes are blocked."
+99,nps,2026-06-24,Hyderabad,4,Do you deliver to Coimbatore?
+100,support_ticket,2026-08-05,Bengaluru,1,Packet was damp when it arrived. Rainy season every year same issue.
+101,app_review,2026-06-17,Bengaluru,1,Please use better waterproof packing for rainy season. Coffee clumped.
+102,app_review,2026-09-25,Chennai,4,"My amma makes it perfectly, I can't. Tips please!"
