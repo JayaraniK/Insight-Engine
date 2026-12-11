@@ -25,6 +25,9 @@ options = ClaudeAgentOptions(
     allowed_tools=["Read", "Glob"],
     # Safety limit: stop after 5 rounds of the loop
     max_turns=5,
+    # Which Claude model does the thinking. "haiku" is the fastest, cheapest one:
+    # plenty for a simple job like this. Try "sonnet" or "opus" to compare.
+    model="haiku",
 )
 
 GOAL = "Read README.md and summarise what this project is in 3 short bullets."
