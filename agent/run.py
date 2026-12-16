@@ -6,6 +6,7 @@ The orchestrator doesn't do the research itself. Like a design lead, it
 plans, delegates to specialists, reviews and decides what happens next.
 """
 import asyncio
+import json
 import sqlite3
 from pathlib import Path
 
@@ -75,6 +76,10 @@ async def main():
             cost = f"${message.total_cost_usd:.4f}" if message.total_cost_usd is not None else "n/a"
             print(f"\n📋 LEAD'S SUMMARY\n{message.result}")
             print(f"\n✅ DONE · {message.duration_ms / 1000:.0f}s · {cost}")
+            # Lesson 8: save cost and time so the evals can track them
+            (ROOT / "outputs" / "run_meta.json").write_text(json.dumps({
+                "cost_usd": message.total_cost_usd, "seconds": message.duration_ms / 1000,
+                "turns": message.num_turns}))
 
 
 asyncio.run(main())
