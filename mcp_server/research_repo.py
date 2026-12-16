@@ -15,6 +15,8 @@ from pathlib import Path
 
 from fastmcp import FastMCP
 
+from insight_engine.privacy import redact
+
 DB = Path(__file__).resolve().parent.parent / "data" / "kaapi.db"
 mcp = FastMCP("research-repo")
 
@@ -51,8 +53,9 @@ def search_feedback(keyword: str = "", source: str = "", max_rating: int = 5, li
     sql += " ORDER BY id LIMIT ?"
     args.append(min(limit, 200))
     with _db() as con:
-        return [dict(r) for r in con.execute(sql, args).fetchall()]
-    # TODO (Lesson 7): redact phone numbers and emails before returning
+        rows = [dict(r) for r in con.execute(sql, args).fetchall()]
+    # Lesson 7 guardrail: personal details never leave the database
+    return [{**r, "text": redact(r["text"])} for r in rows]
 
 
 @mcp.tool
@@ -61,7 +64,7 @@ def get_feedback(ids: list[int]) -> list[dict]:
     marks = ",".join("?" * len(ids))
     with _db() as con:
         rows = con.execute(f"SELECT id, source, date, city, rating, text FROM feedback WHERE id IN ({marks})", ids)
-        return [dict(r) for r in rows.fetchall()]
+        return [{**dict(r), "text": redact(r["text"])} for r in rows.fetchall()]
 
 
 @mcp.tool

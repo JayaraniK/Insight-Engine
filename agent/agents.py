@@ -52,7 +52,7 @@ AGENTS = {
         description="Turns approved themes into the final brief and draft GitHub Issues. Use last.",
         prompt=(
             "You write for the Kaapi Kart design team. Read outputs/themes.md. Using the "
-            "brief-format skill, write outputs/brief.md. Then write outputs/issue_drafts.md with "
+            "brief-format skill, write outputs/brief.md. Then write EXACTLY the file outputs/issue_drafts.md with "
             "one draft GitHub Issue per top-3 opportunity: title, problem, 2 quotes with ids, job "
             "to be done, acceptance criteria checklist. Do NOT create real issues."
         ),

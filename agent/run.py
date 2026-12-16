@@ -14,6 +14,8 @@ from claude_agent_sdk import (AssistantMessage, ClaudeAgentOptions, ResultMessag
                               TextBlock, ToolUseBlock, query)
 
 from agents import AGENTS
+from claude_agent_sdk.types import HookMatcher
+from guardrails import trace_hook
 
 load_dotenv()
 ROOT = Path(__file__).resolve().parent.parent
@@ -40,6 +42,7 @@ options = ClaudeAgentOptions(
                    "mcp__research__feedback_stats", "mcp__research__search_feedback",
                    "mcp__research__get_feedback", "mcp__research__save_insight",
                    "mcp__research__list_insights"],
+    hooks={"PreToolUse": [HookMatcher(matcher=None, hooks=[trace_hook])]},  # Lesson 7: log every step
     model="sonnet",
     max_turns=30,
 )
