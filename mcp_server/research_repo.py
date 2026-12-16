@@ -30,7 +30,12 @@ def _db():
 
 @mcp.tool
 def search_feedback(keyword: str = "", source: str = "", max_rating: int = 5, limit: int = 25) -> list[dict]:
-    """Search Kaapi Kart customer feedback.
+    """Search Kaapi Kart customer feedback by an exact word or phrase.
+
+    IMPORTANT: this is a literal text match, not a meaning-based search. Customers describe
+    the same problem in many different words ("late", "delay", "where is my order",
+    "damp", "monsoon"), so run several searches with synonyms and related words.
+    If you need everything, leave keyword empty (there are only about 100 items).
 
     keyword: word or phrase to look for in the text (leave empty to get everything).
     source: optional filter, one of app_review, support_ticket, nps, instagram.
