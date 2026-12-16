@@ -41,7 +41,7 @@ options = ClaudeAgentOptions(
     # Pre-approve every tool any team member uses. The orchestrator itself only needs "Agent".
     allowed_tools=["Agent", "Skill", "Read", "Write",
                    "mcp__research__feedback_stats", "mcp__research__search_feedback",
-                   "mcp__research__get_feedback", "mcp__research__save_insight",
+                   "mcp__research__get_feedback", "mcp__research__save_insight", "mcp__research__update_insight",
                    "mcp__research__list_insights"],
     disallowed_tools=["Bash"],  # no shell: an agent tried to rename files to get around a rule
     hooks={"PreToolUse": [HookMatcher(matcher=None, hooks=[trace_hook])]},  # Lesson 7: log every step

@@ -96,6 +96,18 @@ def save_insight(title: str, summary: str, evidence_ids: list[int], severity: st
 
 
 @mcp.tool
+def update_insight(insight_id: int, title: str, summary: str, evidence_ids: list[int], severity: str) -> dict:
+    """Revise an insight you saved earlier (for example after critic feedback).
+    Use this instead of save_insight when fixing a theme, so there are no duplicates."""
+    if len(evidence_ids) < 3:
+        return {"updated": False, "reason": "An insight needs at least 3 pieces of evidence."}
+    with _db() as con:
+        cur = con.execute("UPDATE insights SET title=?, summary=?, evidence_ids=?, severity=? WHERE id=?",
+                          (title, summary, json.dumps(evidence_ids), severity, insight_id))
+        return {"updated": cur.rowcount == 1, "insight_id": insight_id}
+
+
+@mcp.tool
 def list_insights() -> list[dict]:
     """List all insights saved so far, newest first."""
     with _db() as con:

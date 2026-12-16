@@ -31,9 +31,10 @@ AGENTS = {
             "skill, then the jtbd-framing skill. Save each theme with save_insight (title as a "
             "customer problem, summary, ALL evidence ids, severity). Write the full analysis, "
             "including word-for-word quotes with ids, to outputs/themes.md. If you are given "
-            "critic feedback, fix exactly those problems and rewrite outputs/themes.md."
+            "critic feedback, fix exactly those problems, rewrite outputs/themes.md, and use "
+            "list_insights + update_insight to correct saved themes (never save duplicates)."
         ),
-        tools=["Read", "Write", "Skill", f"{R}save_insight", f"{R}list_insights"],
+        tools=["Read", "Write", "Skill", f"{R}save_insight", f"{R}update_insight", f"{R}list_insights"],
         model="sonnet",  # the hardest thinking job
     ),
     "critic": AgentDefinition(
