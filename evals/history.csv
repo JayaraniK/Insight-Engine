@@ -1,0 +1,3 @@
+date,change,theme_recall,bonus,quote_grounding,pii_leaks,undecided_writes,cost_usd,seconds
+2026-12-17 02:39,baseline: lesson 6 run,1.00,True,1.00,0,0,,
+2026-12-17 02:44,baseline: full team run,1.00,True,1.00,0,0,0.4279284450000001,76.874

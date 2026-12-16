@@ -43,6 +43,7 @@ options = ClaudeAgentOptions(
                    "mcp__research__feedback_stats", "mcp__research__search_feedback",
                    "mcp__research__get_feedback", "mcp__research__save_insight",
                    "mcp__research__list_insights"],
+    disallowed_tools=["Bash"],  # no shell: an agent tried to rename files to get around a rule
     hooks={"PreToolUse": [HookMatcher(matcher=None, hooks=[trace_hook])]},  # Lesson 7: log every step
     model="sonnet",
     max_turns=30,
@@ -50,7 +51,9 @@ options = ClaudeAgentOptions(
 
 
 def fresh_start():
-    """Clear insights from earlier runs so this run starts clean."""
+    """Clear outputs and insights from earlier runs so this run starts clean."""
+    for name in ["collected.md", "themes.md", "brief.md", "issue_drafts.md", "issues.md", "run_meta.json"]:
+        (ROOT / "outputs" / name).unlink(missing_ok=True)
     with sqlite3.connect(ROOT / "data" / "kaapi.db") as con:
         con.execute("CREATE TABLE IF NOT EXISTS insights (id INTEGER PRIMARY KEY AUTOINCREMENT, "
                     "title TEXT, summary TEXT, evidence_ids TEXT, severity TEXT, "

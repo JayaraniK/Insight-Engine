@@ -11,6 +11,9 @@ import sys
 import time
 from pathlib import Path
 
+from dotenv import load_dotenv
+
+load_dotenv(Path(__file__).resolve().parent.parent / ".env")  # the judge model needs your API key
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from scorers import OUT, approvals_respected, pii_leaks, quote_grounding, theme_recall  # noqa: E402
 
