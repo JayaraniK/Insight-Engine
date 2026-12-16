@@ -148,6 +148,8 @@ PII = [
 
 RATING = {"delivery_monsoon": (1, 3), "grind_confusion": (2, 4), "pause_ux": (1, 3),
           "price_increase": (2, 3), "plastic_packaging": (3, 4), "decoction_howto": (3, 4), "none": (4, 5)}
+PLACES = {"Silk Board": "Bengaluru", "Hosur": "Bengaluru", "BBMP": "Bengaluru",
+          "Kondapur": "Hyderabad", "Hyderabad": "Hyderabad", "Chennai": "Chennai"}
 SOURCES = ["app_review", "support_ticket", "nps", "instagram"]
 CITIES = ["Bengaluru"] * 5 + ["Chennai"] * 3 + ["Hyderabad"] * 2
 
@@ -174,6 +176,9 @@ feedback, truth = [], []
 for i, r in enumerate(rows, start=1):
     main_theme = r["themes"][0] if r["themes"] else "none"
     city = random.choice(CITIES)
+    for place, fixed_city in PLACES.items():  # keep city consistent with places named in the text
+        if place in r["text"]:
+            city = fixed_city
     text = r["text"]
     has_pii = (i - 1) in pii_ids
     if has_pii:
